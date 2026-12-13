@@ -2,3 +2,5 @@ psutil
 fastapi 
 uvicorn
 scikit-learn
+transformers
+accelerate
