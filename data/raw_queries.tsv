@@ -1,0 +1,460 @@
+thermal_and_load_triage	Check my CPU usage and thermals
+thermal_and_load_triage	Can you tell me my cpu load?
+thermal_and_load_triage	What is my CPU temperature?
+thermal_and_load_triage	How much processor usage do I have
+thermal_and_load_triage	Show me my thermal readings
+thermal_and_load_triage	Display processor load information
+thermal_and_load_triage	Provide thermal status update
+thermal_and_load_triage	Update me on CPU performance
+thermal_and_load_triage	What is my processor and memory usage?
+thermal_and_load_triage	Show me my RAM and CPU load
+thermal_and_load_triage	How is my CPU/RAM?
+thermal_and_load_triage	Show me information on my RAM
+thermal_and_load_triage	What is my ram usage?
+thermal_and_load_triage	Check my RAM usage and performance
+thermal_and_load_triage	Tell me my RAM and cpu load
+thermal_and_load_triage	Tell me about the thermals on my system
+thermal_and_load_triage	How hot is my computer right now
+thermal_and_load_triage	What is the current temperature of my processor?
+thermal_and_load_triage	How much swap memory am I using?
+thermal_and_load_triage	Is my ram in swap?
+thermal_and_load_triage	How is the usage of my processor and ram
+thermal_and_load_triage	Give me metrics about my RAM
+thermal_and_load_triage	Show me the current CPU and RAM load
+thermal_and_load_triage	Tell me if my mac is running hot
+thermal_and_load_triage	Update me on my thermal load
+thermal_and_load_triage	Why is my mac so damn hot?
+thermal_and_load_triage	Why is my computer running so slow
+thermal_and_load_triage	This thing feels like hot lava
+thermal_and_load_triage	My computer is burning me right now, wtf
+thermal_and_load_triage	Why does my CPU feel so hot?
+thermal_and_load_triage	What apps are using the most cpu and ram?
+thermal_and_load_triage	What apps are making my computer run so slow
+thermal_and_load_triage	What is making my computer run so hot?
+thermal_and_load_triage	This thing is so slowwww
+thermal_and_load_triage	Help me figure out why my computer is running so slow
+thermal_and_load_triage	Show me which apps i should close to reduce CPU and RAM usage
+thermal_and_load_triage	Can you show me what to close to cool my mac?
+thermal_and_load_triage	Why is my computer so hot and slow
+thermal_and_load_triage	What is absolutely blasting my processor right now
+thermal_and_load_triage	Would you be so kind as to show me my CPU load
+thermal_and_load_triage	Why is my fan so loud right now
+thermal_and_load_triage	My computer is so hot I think its gonna melt
+thermal_and_load_triage	Whyyyyy this thing is so hot
+thermal_and_load_triage	Can you help me understand why my computer is burning?
+thermal_and_load_triage	My computer is on fire
+thermal_and_load_triage	Help, how do I cool down my mac?
+thermal_and_load_triage	What is making my computer so slow?
+thermal_and_load_triage	Can you help me close some heavy apps
+thermal_and_load_triage	Help! my mac is running so slow and hot
+thermal_and_load_triage	What should i close to make my computer run cooler?
+thermal_and_load_triage	Processor
+thermal_and_load_triage	CPU
+thermal_and_load_triage	RAM
+thermal_and_load_triage	cpu/ram
+thermal_and_load_triage	hot
+thermal_and_load_triage	thermals
+thermal_and_load_triage	temperature
+thermal_and_load_triage	temperature and load
+thermal_and_load_triage	load
+thermal_and_load_triage	apps using memory
+thermal_and_load_triage	heaviest apps
+thermal_and_load_triage	heaviest loads
+thermal_and_load_triage	what apps to close
+thermal_and_load_triage	computer hot help
+thermal_and_load_triage	mac burning
+thermal_and_load_triage	temps
+thermal_and_load_triage	therms
+thermal_and_load_triage	prcoessor load
+thermal_and_load_triage	show cpu
+thermal_and_load_triage	display powermetrics
+thermal_and_load_triage	how is my mac doing temperature wise
+thermal_and_load_triage	my mac is hotttt
+thermal_and_load_triage	heat
+thermal_and_load_triage	cpu usage
+thermal_and_load_triage	memory usage
+thermal_and_load_triage	What is loading my memory
+thermal_and_load_triage	Something is definitely wrong with my computer, show me why its hot
+thermal_and_load_triage	triage my processor and memory usage
+thermal_and_load_triage	display the underlying load on my mac
+thermal_and_load_triage	why is this thing overheating
+thermal_and_load_triage	I feel like my mac is hotter than usual
+thermal_and_load_triage	Is my mac cpu running like normal?
+thermal_and_load_triage	Is it just hot outside or is my mac running hot?
+thermal_and_load_triage	Is it just me or is this thing very hot
+thermal_and_load_triage	Its really hot outside, is that making my mac run slower
+thermal_and_load_triage	Is the temperature of my mac normal
+thermal_and_load_triage	How is my memory doing
+thermal_and_load_triage	Is there a lot of swap with on SSD
+thermal_and_load_triage	Is my ram being used too much
+thermal_and_load_triage	tell me about my cpu and ram
+thermal_and_load_triage	my computer is weirdly hot
+thermal_and_load_triage	Can you explain why my computer is running slow
+thermal_and_load_triage	hot and slowly this thing is running
+thermal_and_load_triage	can you show me what to close to cool my mac
+thermal_and_load_triage	can you show me my usage so i can see if i should cool down my mac
+thermal_and_load_triage	what could i close to cool down my cpu
+thermal_and_load_triage	is my ram and processor usage out of control?
+thermal_and_load_triage	how long has my mac been running hot
+thermal_and_load_triage	has cpu load been high for a long time
+thermal_and_load_triage	how has my thermal load evolved recently?
+directory_and_disk_usage	How much disk space do I have left?
+directory_and_disk_usage	What is taking up the most space on my Desktop?
+directory_and_disk_usage	Show me the biggest files in my Downloads folder
+directory_and_disk_usage	Why is my Macintosh HD almost full?
+directory_and_disk_usage	Which folders are eating up all my storage?
+directory_and_disk_usage	Check disk usage in ~/Projects
+directory_and_disk_usage	How many gigabytes of free storage are left on my SSD?
+directory_and_disk_usage	Rank the largest subdirectories in Documents
+directory_and_disk_usage	Find the biggest mov or dmg files on my Desktop
+directory_and_disk_usage	How big is my Desktop folder right now?
+directory_and_disk_usage	What is taking up space in my Pictures folder?
+directory_and_disk_usage	Scan my Downloads for huge files I forgot about
+directory_and_disk_usage	Show folder sizes in ~/Documents
+directory_and_disk_usage	Where did all my hard drive space go?
+directory_and_disk_usage	My startup disk is almost full, what is taking up space?
+directory_and_disk_usage	List the top space hogs in my home folder
+directory_and_disk_usage	How much storage is my Movies folder using?
+directory_and_disk_usage	Check available storage on my MacBook
+directory_and_disk_usage	What are the 5 biggest files in Downloads?
+directory_and_disk_usage	Show me what is hogging storage on my computer
+directory_and_disk_usage	disk space
+directory_and_disk_usage	storage left
+directory_and_disk_usage	biggest files
+directory_and_disk_usage	desktop size
+directory_and_disk_usage	downloads space
+directory_and_disk_usage	ssd usage
+directory_and_disk_usage	folder sizes
+directory_and_disk_usage	heavy files on desktop
+directory_and_disk_usage	free space
+directory_and_disk_usage	disk usage
+directory_and_disk_usage	I keep getting a your disk is almost full popup, help me see why
+directory_and_disk_usage	What large files are sitting in my Music folder?
+directory_and_disk_usage	Break down storage usage inside my Desktop
+directory_and_disk_usage	Can you check how much space ~/Desktop is taking up?
+directory_and_disk_usage	Which directory in my home folder is the largest?
+directory_and_disk_usage	Find giant zip or installer files in Downloads
+directory_and_disk_usage	How full is my internal drive?
+directory_and_disk_usage	Show me the largest files in ~/Documents
+directory_and_disk_usage	Check space used by my Applications folder
+directory_and_disk_usage	Give me a disk usage report for Downloads
+directory_and_disk_usage	whats eating my storage
+directory_and_disk_usage	how much gb do i have left
+directory_and_disk_usage	show biggest folders
+directory_and_disk_usage	scan desktop storage
+directory_and_disk_usage	check hd space
+directory_and_disk_usage	largest files on my mac
+directory_and_disk_usage	how much room is left on my hard drive
+directory_and_disk_usage	find huge files in ~/Downloads
+directory_and_disk_usage	storage breakdown for my Desktop
+directory_and_disk_usage	why do I have so little free space left
+duplicate_file_finder	Find duplicate files in Downloads and Desktop
+duplicate_file_finder	Are there duplicate files on my Desktop?
+duplicate_file_finder	Scan my Downloads folder for duplicate files
+duplicate_file_finder	Check if I have two copies of the same file on my Desktop
+duplicate_file_finder	Find redundant copies of files I can safely delete
+duplicate_file_finder	Which files are duplicated across Downloads and Documents?
+duplicate_file_finder	Look for identical files wasting space in Downloads
+duplicate_file_finder	Suggest duplicate files to clean up on my Mac
+duplicate_file_finder	Do I have repeated downloads of the same dmg or pdf?
+duplicate_file_finder	Check for duplicate photos or PDFs in Desktop
+duplicate_file_finder	Scan Downloads and Desktop for identical files
+duplicate_file_finder	Are there multiple copies of the same file in my Documents?
+duplicate_file_finder	Detect duplicate files by hash in Downloads
+duplicate_file_finder	Find identical files sitting in two different folders
+duplicate_file_finder	I think I downloaded the same installer twice, can you check?
+duplicate_file_finder	Show me duplicate files taking up space
+duplicate_file_finder	Check if any files in ~/Desktop are exact copies
+duplicate_file_finder	Find duplicate mp3 or audio files on my Desktop
+duplicate_file_finder	Clean up suggestions for duplicate files in Downloads
+duplicate_file_finder	Search for repeated copies of files in my home folder
+duplicate_file_finder	duplicate files
+duplicate_file_finder	find dupes
+duplicate_file_finder	dupes in downloads
+duplicate_file_finder	desktop duplicates
+duplicate_file_finder	identical files
+duplicate_file_finder	repeated files
+duplicate_file_finder	check for duplicates
+duplicate_file_finder	duplicate finder
+duplicate_file_finder	extra copies of files
+duplicate_file_finder	clean up dupes
+duplicate_file_finder	Did I accidentally save two copies of the same document?
+duplicate_file_finder	Find files with matching content in Downloads
+duplicate_file_finder	How much space can I reclaim by deleting duplicate files?
+duplicate_file_finder	Scan ~/Documents for duplicate PDFs
+duplicate_file_finder	Check if there are duplicate images in Pictures
+duplicate_file_finder	List all duplicate file groups in Downloads
+duplicate_file_finder	Are there any cloned files cluttering my Desktop?
+duplicate_file_finder	Find duplicate downloads I can trash
+duplicate_file_finder	Check for exact file matches across Desktop and Downloads
+duplicate_file_finder	Show duplicate files sorted by wasted space
+duplicate_file_finder	any dupes on my desktop?
+duplicate_file_finder	find exact copies of files in downloads
+duplicate_file_finder	do i have duplicate files wasting space
+duplicate_file_finder	scan for identical files
+duplicate_file_finder	which files did I download multiple times
+duplicate_file_finder	check duplicates in ~/Downloads
+duplicate_file_finder	find duplicate files on my mac
+duplicate_file_finder	are there two versions of the same file on Desktop
+duplicate_file_finder	deduplicate check for Downloads
+duplicate_file_finder	show me redundant files I can delete
+peripherals_and_displays	What Bluetooth devices and monitors are connected?
+peripherals_and_displays	Check the battery level on my AirPods
+peripherals_and_displays	Which Bluetooth accessories are paired and connected right now?
+peripherals_and_displays	What external monitors are plugged into my Mac?
+peripherals_and_displays	Check my display resolution and refresh rate
+peripherals_and_displays	Are any USB devices connected right now?
+peripherals_and_displays	Show connected peripherals and displays
+peripherals_and_displays	Is my external monitor running at 60Hz or 120Hz?
+peripherals_and_displays	What is connected over Bluetooth right now?
+peripherals_and_displays	Check my wireless mouse and keyboard battery percentage
+peripherals_and_displays	List all connected USB and Bluetooth gear
+peripherals_and_displays	What displays are currently active?
+peripherals_and_displays	Are my AirPods still connected to my MacBook?
+peripherals_and_displays	Show details on my built-in and external displays
+peripherals_and_displays	What devices are plugged into my USB-C ports?
+peripherals_and_displays	Is my Bluetooth trackpad connected?
+peripherals_and_displays	Why is my audio still playing through Bluetooth, what is connected?
+peripherals_and_displays	Check if my external SSD or flash drive is showing up on USB
+peripherals_and_displays	What resolution is my screen currently set to?
+peripherals_and_displays	Are any of my wireless peripherals low on battery?
+peripherals_and_displays	bluetooth devices
+peripherals_and_displays	connected monitors
+peripherals_and_displays	airpods battery
+peripherals_and_displays	usb devices
+peripherals_and_displays	peripherals
+peripherals_and_displays	display resolution
+peripherals_and_displays	refresh rate
+peripherals_and_displays	bluetooth battery
+peripherals_and_displays	external screen
+peripherals_and_displays	connected gear
+peripherals_and_displays	Check if my MIDI controller is detected over USB
+peripherals_and_displays	List every Bluetooth device linked to this Mac
+peripherals_and_displays	What monitors are hooked up to my laptop?
+peripherals_and_displays	Is my wireless headset connected?
+peripherals_and_displays	Show my display specs and pixel resolution
+peripherals_and_displays	Are there any accessories plugged into my ports?
+peripherals_and_displays	Check Bluetooth peripheral status
+peripherals_and_displays	How much battery is left on my Bluetooth mouse?
+peripherals_and_displays	Detect connected USB hubs and devices
+peripherals_and_displays	What external hardware is attached to my MacBook?
+peripherals_and_displays	whats connected via bluetooth
+peripherals_and_displays	check monitor refresh rate
+peripherals_and_displays	any usb things plugged in?
+peripherals_and_displays	show displays and peripherals
+peripherals_and_displays	is my external display detected
+peripherals_and_displays	check wireless headphones battery
+peripherals_and_displays	list active bluetooth connections
+peripherals_and_displays	what screen resolution am I running
+peripherals_and_displays	check hardware peripherals
+peripherals_and_displays	is anything connected to bluetooth right now
+wifi_and_lan_diagnostics	Why is my Wi-Fi slow right now?
+wifi_and_lan_diagnostics	What devices are on my local network?
+wifi_and_lan_diagnostics	Check my Wi-Fi signal strength and ping
+wifi_and_lan_diagnostics	What is my local IP address?
+wifi_and_lan_diagnostics	Run a network and DNS latency check
+wifi_and_lan_diagnostics	Is my slow internet caused by my router or DNS?
+wifi_and_lan_diagnostics	Scan my local network for connected devices
+wifi_and_lan_diagnostics	Who else is on my Wi-Fi network right now?
+wifi_and_lan_diagnostics	Check router ping and internet latency
+wifi_and_lan_diagnostics	Diagnose my Wi-Fi connection
+wifi_and_lan_diagnostics	Why are web pages taking forever to load?
+wifi_and_lan_diagnostics	Show all devices in my ARP cache
+wifi_and_lan_diagnostics	Check my Wi-Fi transmit rate and channel
+wifi_and_lan_diagnostics	Test ping to my gateway and 1.1.1.1
+wifi_and_lan_diagnostics	Is my DNS lookup slow right now?
+wifi_and_lan_diagnostics	List all IPs and MAC addresses on my LAN
+wifi_and_lan_diagnostics	Why does my Zoom call keep lagging and dropping packets?
+wifi_and_lan_diagnostics	Am I connected to Wi-Fi and what is my router IP?
+wifi_and_lan_diagnostics	Check if my home router is responding slowly
+wifi_and_lan_diagnostics	Show connected devices on my home Wi-Fi
+wifi_and_lan_diagnostics	wifi speed
+wifi_and_lan_diagnostics	lan devices
+wifi_and_lan_diagnostics	ping test
+wifi_and_lan_diagnostics	local ip
+wifi_and_lan_diagnostics	dns latency
+wifi_and_lan_diagnostics	network check
+wifi_and_lan_diagnostics	arp table
+wifi_and_lan_diagnostics	wifi diagnostics
+wifi_and_lan_diagnostics	router ping
+wifi_and_lan_diagnostics	who is on my wifi
+wifi_and_lan_diagnostics	My internet feels super laggy, check my connection
+wifi_and_lan_diagnostics	What is the IP address of my Sonos or printer on the network?
+wifi_and_lan_diagnostics	Check latency to Cloudflare DNS and my gateway
+wifi_and_lan_diagnostics	Scan LAN neighbors on my subnet
+wifi_and_lan_diagnostics	Is my Wi-Fi signal weak or noisy?
+wifi_and_lan_diagnostics	Run a quick Wi-Fi and LAN health check
+wifi_and_lan_diagnostics	Why is my connection lagging so badly right now?
+wifi_and_lan_diagnostics	Show active IP addresses on my local network
+wifi_and_lan_diagnostics	Test my internet latency and DNS response time
+wifi_and_lan_diagnostics	Check Wi-Fi link status and transmit rate
+wifi_and_lan_diagnostics	whats my local ip address
+wifi_and_lan_diagnostics	why is wifi lagging
+wifi_and_lan_diagnostics	check router and internet ping
+wifi_and_lan_diagnostics	devices on my lan
+wifi_and_lan_diagnostics	is dns slow right now
+wifi_and_lan_diagnostics	check my network latency
+wifi_and_lan_diagnostics	how many devices are on my network
+wifi_and_lan_diagnostics	test wifi connection
+wifi_and_lan_diagnostics	ping my router
+wifi_and_lan_diagnostics	diagnose slow internet on my mac
+background_daemons_and_sleep	What background services are preventing my Mac from sleeping?
+background_daemons_and_sleep	Why won't my MacBook go to sleep?
+background_daemons_and_sleep	What background processes or daemons are running?
+background_daemons_and_sleep	Check active sleep blockers and power assertions
+background_daemons_and_sleep	Which third-party launch agents are running in the background?
+background_daemons_and_sleep	Are any Homebrew services running right now?
+background_daemons_and_sleep	What is keeping my display from sleeping?
+background_daemons_and_sleep	Show running background daemons and agents
+background_daemons_and_sleep	Why did my Mac stay awake all night with the lid closed?
+background_daemons_and_sleep	Check pmset sleep assertions
+background_daemons_and_sleep	What background apps or updaters are active?
+background_daemons_and_sleep	List active third-party background services
+background_daemons_and_sleep	Is any app blocking idle sleep right now?
+background_daemons_and_sleep	Audit my running launchctl background agents
+background_daemons_and_sleep	Check if any VPN or updater daemon is running in the background
+background_daemons_and_sleep	What background tasks are keeping my Mac awake?
+background_daemons_and_sleep	Show running brew services and launch agents
+background_daemons_and_sleep	Why is my screen refusing to turn off when I step away?
+background_daemons_and_sleep	Check what is holding a power assertion on my Mac
+background_daemons_and_sleep	Which non-Apple daemons are loaded on my system?
+background_daemons_and_sleep	sleep blockers
+background_daemons_and_sleep	background daemons
+background_daemons_and_sleep	launch agents
+background_daemons_and_sleep	brew services
+background_daemons_and_sleep	power assertions
+background_daemons_and_sleep	why wont my mac sleep
+background_daemons_and_sleep	background services
+background_daemons_and_sleep	launchctl list
+background_daemons_and_sleep	preventing sleep
+background_daemons_and_sleep	active daemons
+background_daemons_and_sleep	Something is keeping my MacBook awake and draining battery, what is it?
+background_daemons_and_sleep	List running Homebrew background daemons
+background_daemons_and_sleep	Check if Chrome or Spotify is blocking system sleep
+background_daemons_and_sleep	What third-party background helpers are running right now?
+background_daemons_and_sleep	Show all active sleep assertions from pmset
+background_daemons_and_sleep	Why is my Mac not auto-sleeping?
+background_daemons_and_sleep	Inspect running launchd user agents
+background_daemons_and_sleep	Are there background updaters running on my Mac?
+background_daemons_and_sleep	Check background daemons and sleep state
+background_daemons_and_sleep	What processes are preventing display sleep?
+background_daemons_and_sleep	whats keeping my mac awake
+background_daemons_and_sleep	check background agents
+background_daemons_and_sleep	any brew services running?
+background_daemons_and_sleep	why isnt my display sleeping
+background_daemons_and_sleep	show third party daemons
+background_daemons_and_sleep	check sleep assertions
+background_daemons_and_sleep	what is blocking sleep on my macbook
+background_daemons_and_sleep	list background launch agents
+background_daemons_and_sleep	are any background daemons active
+background_daemons_and_sleep	check why my mac stays awake
+open_ended_rag_and_chat	Where is my W-2 from 2025?
+open_ended_rag_and_chat	Find my tax return PDF from last year
+open_ended_rag_and_chat	Where did I save my latest resume?
+open_ended_rag_and_chat	Summarize the lecture notes PDF I downloaded last week
+open_ended_rag_and_chat	What did my cover letter for summer 2026 say?
+open_ended_rag_and_chat	Find the receipt for my flight confirmation
+open_ended_rag_and_chat	Look through my documents for my lease agreement
+open_ended_rag_and_chat	What was my federal tax withheld on my 2025 W2?
+open_ended_rag_and_chat	Compare the two research papers in my Documents folder
+open_ended_rag_and_chat	Find the screenshot I took of the error message yesterday
+open_ended_rag_and_chat	Where is that syllabus PDF for my machine learning class?
+open_ended_rag_and_chat	Summarize the notes in my taxes folder
+open_ended_rag_and_chat	Find any document mentioning health insurance
+open_ended_rag_and_chat	What does my offer letter say about my start date?
+open_ended_rag_and_chat	Locate my passport scan or ID photo
+open_ended_rag_and_chat	Search my local files for notes on ModernBERT
+open_ended_rag_and_chat	What were the main takeaways from the PDF I saved yesterday?
+open_ended_rag_and_chat	Find my homework 1 PDF in Downloads
+open_ended_rag_and_chat	Pull up the essay I wrote about distributed systems
+open_ended_rag_and_chat	Where did I put the contract PDF I signed last month?
+open_ended_rag_and_chat	How does DNS resolution work under the hood?
+open_ended_rag_and_chat	What is the difference between RAM and SSD swap memory?
+open_ended_rag_and_chat	Why do lithium-ion batteries degrade over time?
+open_ended_rag_and_chat	How does SHA-256 hashing detect duplicate files?
+open_ended_rag_and_chat	What is a launchd daemon in macOS?
+open_ended_rag_and_chat	Explain how Wi-Fi channels and SNR affect network speed
+open_ended_rag_and_chat	What does load average mean on Unix systems?
+open_ended_rag_and_chat	How does thermal throttling protect a CPU from overheating?
+open_ended_rag_and_chat	What is the difference between APFS and HFS+ on macOS?
+open_ended_rag_and_chat	How do Bluetooth codecs like AAC and aptX work?
+open_ended_rag_and_chat	find out for me what kind of benefits military veterans have after retirement
+open_ended_rag_and_chat	do people prefer summer over fall
+open_ended_rag_and_chat	any headlines from my areai
+open_ended_rag_and_chat	how the bikes looks
+open_ended_rag_and_chat	when is the next nintendo direct
+open_ended_rag_and_chat	who was the first capcom character
+open_ended_rag_and_chat	which character is the most famous from titanic
+open_ended_rag_and_chat	how many players are on the chicago bulls
+open_ended_rag_and_chat	a the bike looks very nice
+open_ended_rag_and_chat	what city is the super bowl
+open_ended_rag_and_chat	what are some ways to prepare portabello mushrooms
+open_ended_rag_and_chat	is yoga healthy
+open_ended_rag_and_chat	what is the solution to the grandfather paradox
+open_ended_rag_and_chat	what are my local news stations
+open_ended_rag_and_chat	is it worth investing in target
+open_ended_rag_and_chat	how many points has the nyse gone up by this month
+open_ended_rag_and_chat	how win money in internet
+open_ended_rag_and_chat	what is the current market trend
+open_ended_rag_and_chat	what is the largest state in the us
+open_ended_rag_and_chat	i need to speak to customer service regarding my flight
+open_ended_rag_and_chat	can you list me tiger wood's stats
+open_ended_rag_and_chat	what year was shawshank redemption released
+open_ended_rag_and_chat	when was the last worker's strike in amsterdam
+open_ended_rag_and_chat	is the stock market up or down today
+open_ended_rag_and_chat	what's the alma mater of the man that started youtube
+open_ended_rag_and_chat	can you read me the last text
+open_ended_rag_and_chat	are you able to answer algebra equations
+open_ended_rag_and_chat	what is the origin of the name michael
+open_ended_rag_and_chat	is va treatment free for veterans
+open_ended_rag_and_chat	can you check my privacy online settting
+open_ended_rag_and_chat	what is the most expensive building on wall street
+open_ended_rag_and_chat	can you show me my 3-digit credit card verification number
+open_ended_rag_and_chat	what's the runtime of all the lord of the rings movies combined
+open_ended_rag_and_chat	give me the local newsi
+open_ended_rag_and_chat	what is npr reporting on right now
+open_ended_rag_and_chat	when was nintendo created
+open_ended_rag_and_chat	who are dan and dave
+open_ended_rag_and_chat	why are exponents preformed before multiplication in the order of operations
+open_ended_rag_and_chat	how many pokemon are there
+open_ended_rag_and_chat	how old are rick ad morty
+open_ended_rag_and_chat	when was the theory of evolution first considered
+open_ended_rag_and_chat	get me the rates of hacking susceptibility for household in my area
+open_ended_rag_and_chat	are trees absolutely necessary to survive
+open_ended_rag_and_chat	who is the current captain of this ship
+open_ended_rag_and_chat	what is a semitic language
+open_ended_rag_and_chat	what years has korea been at war
+open_ended_rag_and_chat	please take me back to the year 1982
+open_ended_rag_and_chat	where was salt created
+open_ended_rag_and_chat	who is the scariest character in start trek
+open_ended_rag_and_chat	which nations were on each side of the conflict in world war ii
+open_ended_rag_and_chat	has anyone ever time traveled before
+open_ended_rag_and_chat	what animals have alpha males
+open_ended_rag_and_chat	how long do wire transfers take
+open_ended_rag_and_chat	what is the next football game
+open_ended_rag_and_chat	what year was star trek released
+open_ended_rag_and_chat	are tattoos safe to get
+open_ended_rag_and_chat	when did the mls start
+open_ended_rag_and_chat	what are some ways to reduce spending
+open_ended_rag_and_chat	are deer indigenous to north america
+open_ended_rag_and_chat	what is the formula for the surface area of a cylinder
+open_ended_rag_and_chat	How do I free up system data storage on macOS manually?
+open_ended_rag_and_chat	What is the best external SSD to buy for a MacBook?
+open_ended_rag_and_chat	Should I delete Time Machine local snapshots to save space?
+open_ended_rag_and_chat	Why do duplicate files happen when syncing iCloud Drive?
+open_ended_rag_and_chat	Write a bash one-liner to rename all png files in a folder
+open_ended_rag_and_chat	How do I connect two external monitors to an M2 MacBook Air?
+open_ended_rag_and_chat	Why does Bluetooth audio drop to low quality when using the mic?
+open_ended_rag_and_chat	Compare Thunderbolt 4 and USB-C display cables
+open_ended_rag_and_chat	What is the difference between 2.4 GHz and 5 GHz Wi-Fi bands?
+open_ended_rag_and_chat	How do I flush the DNS cache on macOS Sonoma or Sequoia?
+open_ended_rag_and_chat	Explain what ARP spoofing is on a local network
+open_ended_rag_and_chat	How do I create a custom LaunchAgent plist file on macOS?
+open_ended_rag_and_chat	Is it safe to disable Spotlight indexing to save battery?
+open_ended_rag_and_chat	What does caffeinate do in the macOS terminal?
+open_ended_rag_and_chat	Summarize the budget spreadsheet in my Documents folder
+open_ended_rag_and_chat	What did the recruiter say in my interview prep notes?
+open_ended_rag_and_chat	Find any mention of neural networks in my saved PDFs
+open_ended_rag_and_chat	Pull the key dates from my syllabus document
+open_ended_rag_and_chat	Check my notes for the API key setup instructions I wrote down
+open_ended_rag_and_chat	What projects did I list on the resume on my Desktop?

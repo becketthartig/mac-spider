@@ -1,0 +1,368 @@
+{"text": "Check available storage on my MacBook", "label": 1, "intent": "directory_and_disk_usage"}
+{"text": "Compare Thunderbolt 4 and USB-C display cables", "label": 6, "intent": "open_ended_rag_and_chat"}
+{"text": "Pull up the essay I wrote about distributed systems", "label": 6, "intent": "open_ended_rag_and_chat"}
+{"text": "What large files are sitting in my Music folder?", "label": 1, "intent": "directory_and_disk_usage"}
+{"text": "Summarize the budget spreadsheet in my Documents folder", "label": 6, "intent": "open_ended_rag_and_chat"}
+{"text": "what city is the super bowl", "label": 6, "intent": "open_ended_rag_and_chat"}
+{"text": "Run a quick Wi-Fi and LAN health check", "label": 4, "intent": "wifi_and_lan_diagnostics"}
+{"text": "List active third-party background services", "label": 5, "intent": "background_daemons_and_sleep"}
+{"text": "Show my display specs and pixel resolution", "label": 3, "intent": "peripherals_and_displays"}
+{"text": "Is my ram being used too much", "label": 0, "intent": "thermal_and_load_triage"}
+{"text": "show cpu", "label": 0, "intent": "thermal_and_load_triage"}
+{"text": "what is npr reporting on right now", "label": 6, "intent": "open_ended_rag_and_chat"}
+{"text": "Why did my Mac stay awake all night with the lid closed?", "label": 5, "intent": "background_daemons_and_sleep"}
+{"text": "Test ping to my gateway and 1.1.1.1", "label": 4, "intent": "wifi_and_lan_diagnostics"}
+{"text": "Inspect running launchd user agents", "label": 5, "intent": "background_daemons_and_sleep"}
+{"text": "what is blocking sleep on my macbook", "label": 5, "intent": "background_daemons_and_sleep"}
+{"text": "when was nintendo created", "label": 6, "intent": "open_ended_rag_and_chat"}
+{"text": "deduplicate check for Downloads", "label": 2, "intent": "duplicate_file_finder"}
+{"text": "Where did I save my latest resume?", "label": 6, "intent": "open_ended_rag_and_chat"}
+{"text": "network check", "label": 4, "intent": "wifi_and_lan_diagnostics"}
+{"text": "prcoessor load", "label": 0, "intent": "thermal_and_load_triage"}
+{"text": "Find duplicate files in Downloads and Desktop", "label": 2, "intent": "duplicate_file_finder"}
+{"text": "Where is that syllabus PDF for my machine learning class?", "label": 6, "intent": "open_ended_rag_and_chat"}
+{"text": "Show duplicate files sorted by wasted space", "label": 2, "intent": "duplicate_file_finder"}
+{"text": "Is my DNS lookup slow right now?", "label": 4, "intent": "wifi_and_lan_diagnostics"}
+{"text": "how the bikes looks", "label": 6, "intent": "open_ended_rag_and_chat"}
+{"text": "I keep getting a your disk is almost full popup, help me see why", "label": 1, "intent": "directory_and_disk_usage"}
+{"text": "Show me information on my RAM", "label": 0, "intent": "thermal_and_load_triage"}
+{"text": "dupes in downloads", "label": 2, "intent": "duplicate_file_finder"}
+{"text": "How hot is my computer right now", "label": 0, "intent": "thermal_and_load_triage"}
+{"text": "Check my notes for the API key setup instructions I wrote down", "label": 6, "intent": "open_ended_rag_and_chat"}
+{"text": "Why is my connection lagging so badly right now?", "label": 4, "intent": "wifi_and_lan_diagnostics"}
+{"text": "what year was shawshank redemption released", "label": 6, "intent": "open_ended_rag_and_chat"}
+{"text": "What is making my computer so slow?", "label": 0, "intent": "thermal_and_load_triage"}
+{"text": "check background agents", "label": 5, "intent": "background_daemons_and_sleep"}
+{"text": "any brew services running?", "label": 5, "intent": "background_daemons_and_sleep"}
+{"text": "which nations were on each side of the conflict in world war ii", "label": 6, "intent": "open_ended_rag_and_chat"}
+{"text": "Whyyyyy this thing is so hot", "label": 0, "intent": "thermal_and_load_triage"}
+{"text": "repeated files", "label": 2, "intent": "duplicate_file_finder"}
+{"text": "Show all devices in my ARP cache", "label": 4, "intent": "wifi_and_lan_diagnostics"}
+{"text": "Suggest duplicate files to clean up on my Mac", "label": 2, "intent": "duplicate_file_finder"}
+{"text": "check hd space", "label": 1, "intent": "directory_and_disk_usage"}
+{"text": "Is my slow internet caused by my router or DNS?", "label": 4, "intent": "wifi_and_lan_diagnostics"}
+{"text": "Can you check how much space ~/Desktop is taking up?", "label": 1, "intent": "directory_and_disk_usage"}
+{"text": "duplicate files", "label": 2, "intent": "duplicate_file_finder"}
+{"text": "can you show me my usage so i can see if i should cool down my mac", "label": 0, "intent": "thermal_and_load_triage"}
+{"text": "show me redundant files I can delete", "label": 2, "intent": "duplicate_file_finder"}
+{"text": "Check pmset sleep assertions", "label": 5, "intent": "background_daemons_and_sleep"}
+{"text": "temps", "label": 0, "intent": "thermal_and_load_triage"}
+{"text": "check my network latency", "label": 4, "intent": "wifi_and_lan_diagnostics"}
+{"text": "Show me duplicate files taking up space", "label": 2, "intent": "duplicate_file_finder"}
+{"text": "cpu/ram", "label": 0, "intent": "thermal_and_load_triage"}
+{"text": "Show connected peripherals and displays", "label": 3, "intent": "peripherals_and_displays"}
+{"text": "ssd usage", "label": 1, "intent": "directory_and_disk_usage"}
+{"text": "what are some ways to prepare portabello mushrooms", "label": 6, "intent": "open_ended_rag_and_chat"}
+{"text": "my computer is weirdly hot", "label": 0, "intent": "thermal_and_load_triage"}
+{"text": "a the bike looks very nice", "label": 6, "intent": "open_ended_rag_and_chat"}
+{"text": "is yoga healthy", "label": 6, "intent": "open_ended_rag_and_chat"}
+{"text": "Why is my mac so damn hot?", "label": 0, "intent": "thermal_and_load_triage"}
+{"text": "Why is my Macintosh HD almost full?", "label": 1, "intent": "directory_and_disk_usage"}
+{"text": "Check if any VPN or updater daemon is running in the background", "label": 5, "intent": "background_daemons_and_sleep"}
+{"text": "What were the main takeaways from the PDF I saved yesterday?", "label": 6, "intent": "open_ended_rag_and_chat"}
+{"text": "Can you help me understand why my computer is burning?", "label": 0, "intent": "thermal_and_load_triage"}
+{"text": "Where is my W-2 from 2025?", "label": 6, "intent": "open_ended_rag_and_chat"}
+{"text": "disk space", "label": 1, "intent": "directory_and_disk_usage"}
+{"text": "What processes are preventing display sleep?", "label": 5, "intent": "background_daemons_and_sleep"}
+{"text": "How does DNS resolution work under the hood?", "label": 6, "intent": "open_ended_rag_and_chat"}
+{"text": "show displays and peripherals", "label": 3, "intent": "peripherals_and_displays"}
+{"text": "Check my RAM usage and performance", "label": 0, "intent": "thermal_and_load_triage"}
+{"text": "Diagnose my Wi-Fi connection", "label": 4, "intent": "wifi_and_lan_diagnostics"}
+{"text": "Search for repeated copies of files in my home folder", "label": 2, "intent": "duplicate_file_finder"}
+{"text": "who is the current captain of this ship", "label": 6, "intent": "open_ended_rag_and_chat"}
+{"text": "check hardware peripherals", "label": 3, "intent": "peripherals_and_displays"}
+{"text": "What monitors are hooked up to my laptop?", "label": 3, "intent": "peripherals_and_displays"}
+{"text": "My computer is so hot I think its gonna melt", "label": 0, "intent": "thermal_and_load_triage"}
+{"text": "My computer is burning me right now, wtf", "label": 0, "intent": "thermal_and_load_triage"}
+{"text": "Can you help me close some heavy apps", "label": 0, "intent": "thermal_and_load_triage"}
+{"text": "any dupes on my desktop?", "label": 2, "intent": "duplicate_file_finder"}
+{"text": "What is the difference between RAM and SSD swap memory?", "label": 6, "intent": "open_ended_rag_and_chat"}
+{"text": "What is the best external SSD to buy for a MacBook?", "label": 6, "intent": "open_ended_rag_and_chat"}
+{"text": "How full is my internal drive?", "label": 1, "intent": "directory_and_disk_usage"}
+{"text": "What is my local IP address?", "label": 4, "intent": "wifi_and_lan_diagnostics"}
+{"text": "Update me on my thermal load", "label": 0, "intent": "thermal_and_load_triage"}
+{"text": "folder sizes", "label": 1, "intent": "directory_and_disk_usage"}
+{"text": "load", "label": 0, "intent": "thermal_and_load_triage"}
+{"text": "What is making my computer run so hot?", "label": 0, "intent": "thermal_and_load_triage"}
+{"text": "Find identical files sitting in two different folders", "label": 2, "intent": "duplicate_file_finder"}
+{"text": "Something is definitely wrong with my computer, show me why its hot", "label": 0, "intent": "thermal_and_load_triage"}
+{"text": "can you show me my 3-digit credit card verification number", "label": 6, "intent": "open_ended_rag_and_chat"}
+{"text": "Explain how Wi-Fi channels and SNR affect network speed", "label": 6, "intent": "open_ended_rag_and_chat"}
+{"text": "Is it safe to disable Spotlight indexing to save battery?", "label": 6, "intent": "open_ended_rag_and_chat"}
+{"text": "how many pokemon are there", "label": 6, "intent": "open_ended_rag_and_chat"}
+{"text": "Show connected devices on my home Wi-Fi", "label": 4, "intent": "wifi_and_lan_diagnostics"}
+{"text": "who was the first capcom character", "label": 6, "intent": "open_ended_rag_and_chat"}
+{"text": "check why my mac stays awake", "label": 5, "intent": "background_daemons_and_sleep"}
+{"text": "Scan Downloads and Desktop for identical files", "label": 2, "intent": "duplicate_file_finder"}
+{"text": "desktop duplicates", "label": 2, "intent": "duplicate_file_finder"}
+{"text": "How do Bluetooth codecs like AAC and aptX work?", "label": 6, "intent": "open_ended_rag_and_chat"}
+{"text": "Check what is holding a power assertion on my Mac", "label": 5, "intent": "background_daemons_and_sleep"}
+{"text": "What is taking up the most space on my Desktop?", "label": 1, "intent": "directory_and_disk_usage"}
+{"text": "background services", "label": 5, "intent": "background_daemons_and_sleep"}
+{"text": "Would you be so kind as to show me my CPU load", "label": 0, "intent": "thermal_and_load_triage"}
+{"text": "What is my processor and memory usage?", "label": 0, "intent": "thermal_and_load_triage"}
+{"text": "thermals", "label": 0, "intent": "thermal_and_load_triage"}
+{"text": "What is connected over Bluetooth right now?", "label": 3, "intent": "peripherals_and_displays"}
+{"text": "are any background daemons active", "label": 5, "intent": "background_daemons_and_sleep"}
+{"text": "Pull the key dates from my syllabus document", "label": 6, "intent": "open_ended_rag_and_chat"}
+{"text": "Find giant zip or installer files in Downloads", "label": 1, "intent": "directory_and_disk_usage"}
+{"text": "What resolution is my screen currently set to?", "label": 3, "intent": "peripherals_and_displays"}
+{"text": "What is loading my memory", "label": 0, "intent": "thermal_and_load_triage"}
+{"text": "What external monitors are plugged into my Mac?", "label": 3, "intent": "peripherals_and_displays"}
+{"text": "Run a network and DNS latency check", "label": 4, "intent": "wifi_and_lan_diagnostics"}
+{"text": "Can you show me what to close to cool my mac?", "label": 0, "intent": "thermal_and_load_triage"}
+{"text": "What is keeping my display from sleeping?", "label": 5, "intent": "background_daemons_and_sleep"}
+{"text": "What are the 5 biggest files in Downloads?", "label": 1, "intent": "directory_and_disk_usage"}
+{"text": "hot", "label": 0, "intent": "thermal_and_load_triage"}
+{"text": "Tell me about the thermals on my system", "label": 0, "intent": "thermal_and_load_triage"}
+{"text": "disk usage", "label": 1, "intent": "directory_and_disk_usage"}
+{"text": "How much swap memory am I using?", "label": 0, "intent": "thermal_and_load_triage"}
+{"text": "why are exponents preformed before multiplication in the order of operations", "label": 6, "intent": "open_ended_rag_and_chat"}
+{"text": "Show me the biggest files in my Downloads folder", "label": 1, "intent": "directory_and_disk_usage"}
+{"text": "has anyone ever time traveled before", "label": 6, "intent": "open_ended_rag_and_chat"}
+{"text": "triage my processor and memory usage", "label": 0, "intent": "thermal_and_load_triage"}
+{"text": "i need to speak to customer service regarding my flight", "label": 6, "intent": "open_ended_rag_and_chat"}
+{"text": "clean up dupes", "label": 2, "intent": "duplicate_file_finder"}
+{"text": "Find the receipt for my flight confirmation", "label": 6, "intent": "open_ended_rag_and_chat"}
+{"text": "How many gigabytes of free storage are left on my SSD?", "label": 1, "intent": "directory_and_disk_usage"}
+{"text": "Find the biggest mov or dmg files on my Desktop", "label": 1, "intent": "directory_and_disk_usage"}
+{"text": "Check router ping and internet latency", "label": 4, "intent": "wifi_and_lan_diagnostics"}
+{"text": "Scan LAN neighbors on my subnet", "label": 4, "intent": "wifi_and_lan_diagnostics"}
+{"text": "heat", "label": 0, "intent": "thermal_and_load_triage"}
+{"text": "How do I free up system data storage on macOS manually?", "label": 6, "intent": "open_ended_rag_and_chat"}
+{"text": "Where did I put the contract PDF I signed last month?", "label": 6, "intent": "open_ended_rag_and_chat"}
+{"text": "devices on my lan", "label": 4, "intent": "wifi_and_lan_diagnostics"}
+{"text": "What is the difference between APFS and HFS+ on macOS?", "label": 6, "intent": "open_ended_rag_and_chat"}
+{"text": "why do I have so little free space left", "label": 1, "intent": "directory_and_disk_usage"}
+{"text": "are trees absolutely necessary to survive", "label": 6, "intent": "open_ended_rag_and_chat"}
+{"text": "How do I flush the DNS cache on macOS Sonoma or Sequoia?", "label": 6, "intent": "open_ended_rag_and_chat"}
+{"text": "Is my ram in swap?", "label": 0, "intent": "thermal_and_load_triage"}
+{"text": "What should i close to make my computer run cooler?", "label": 0, "intent": "thermal_and_load_triage"}
+{"text": "what is the formula for the surface area of a cylinder", "label": 6, "intent": "open_ended_rag_and_chat"}
+{"text": "is my ram and processor usage out of control?", "label": 0, "intent": "thermal_and_load_triage"}
+{"text": "tell me about my cpu and ram", "label": 0, "intent": "thermal_and_load_triage"}
+{"text": "Compare the two research papers in my Documents folder", "label": 6, "intent": "open_ended_rag_and_chat"}
+{"text": "Check my Wi-Fi transmit rate and channel", "label": 4, "intent": "wifi_and_lan_diagnostics"}
+{"text": "List running Homebrew background daemons", "label": 5, "intent": "background_daemons_and_sleep"}
+{"text": "How do I connect two external monitors to an M2 MacBook Air?", "label": 6, "intent": "open_ended_rag_and_chat"}
+{"text": "I feel like my mac is hotter than usual", "label": 0, "intent": "thermal_and_load_triage"}
+{"text": "Check for exact file matches across Desktop and Downloads", "label": 2, "intent": "duplicate_file_finder"}
+{"text": "My startup disk is almost full, what is taking up space?", "label": 1, "intent": "directory_and_disk_usage"}
+{"text": "what is the most expensive building on wall street", "label": 6, "intent": "open_ended_rag_and_chat"}
+{"text": "ping test", "label": 4, "intent": "wifi_and_lan_diagnostics"}
+{"text": "can you read me the last text", "label": 6, "intent": "open_ended_rag_and_chat"}
+{"text": "What background services are preventing my Mac from sleeping?", "label": 5, "intent": "background_daemons_and_sleep"}
+{"text": "how is my mac doing temperature wise", "label": 0, "intent": "thermal_and_load_triage"}
+{"text": "Check my wireless mouse and keyboard battery percentage", "label": 3, "intent": "peripherals_and_displays"}
+{"text": "What is absolutely blasting my processor right now", "label": 0, "intent": "thermal_and_load_triage"}
+{"text": "Summarize the notes in my taxes folder", "label": 6, "intent": "open_ended_rag_and_chat"}
+{"text": "usb devices", "label": 3, "intent": "peripherals_and_displays"}
+{"text": "lan devices", "label": 4, "intent": "wifi_and_lan_diagnostics"}
+{"text": "Do I have repeated downloads of the same dmg or pdf?", "label": 2, "intent": "duplicate_file_finder"}
+{"text": "This thing is so slowwww", "label": 0, "intent": "thermal_and_load_triage"}
+{"text": "what apps to close", "label": 0, "intent": "thermal_and_load_triage"}
+{"text": "connected monitors", "label": 3, "intent": "peripherals_and_displays"}
+{"text": "Are there background updaters running on my Mac?", "label": 5, "intent": "background_daemons_and_sleep"}
+{"text": "What apps are making my computer run so slow", "label": 0, "intent": "thermal_and_load_triage"}
+{"text": "Locate my passport scan or ID photo", "label": 6, "intent": "open_ended_rag_and_chat"}
+{"text": "Why do duplicate files happen when syncing iCloud Drive?", "label": 6, "intent": "open_ended_rag_and_chat"}
+{"text": "storage breakdown for my Desktop", "label": 1, "intent": "directory_and_disk_usage"}
+{"text": "apps using memory", "label": 0, "intent": "thermal_and_load_triage"}
+{"text": "Did I accidentally save two copies of the same document?", "label": 2, "intent": "duplicate_file_finder"}
+{"text": "what is the current market trend", "label": 6, "intent": "open_ended_rag_and_chat"}
+{"text": "when was the theory of evolution first considered", "label": 6, "intent": "open_ended_rag_and_chat"}
+{"text": "Detect connected USB hubs and devices", "label": 3, "intent": "peripherals_and_displays"}
+{"text": "Find any mention of neural networks in my saved PDFs", "label": 6, "intent": "open_ended_rag_and_chat"}
+{"text": "is my external display detected", "label": 3, "intent": "peripherals_and_displays"}
+{"text": "Summarize the lecture notes PDF I downloaded last week", "label": 6, "intent": "open_ended_rag_and_chat"}
+{"text": "is dns slow right now", "label": 4, "intent": "wifi_and_lan_diagnostics"}
+{"text": "Check for duplicate photos or PDFs in Desktop", "label": 2, "intent": "duplicate_file_finder"}
+{"text": "Scan my Downloads for huge files I forgot about", "label": 1, "intent": "directory_and_disk_usage"}
+{"text": "are you able to answer algebra equations", "label": 6, "intent": "open_ended_rag_and_chat"}
+{"text": "Are there any accessories plugged into my ports?", "label": 3, "intent": "peripherals_and_displays"}
+{"text": "display the underlying load on my mac", "label": 0, "intent": "thermal_and_load_triage"}
+{"text": "identical files", "label": 2, "intent": "duplicate_file_finder"}
+{"text": "desktop size", "label": 1, "intent": "directory_and_disk_usage"}
+{"text": "Show folder sizes in ~/Documents", "label": 1, "intent": "directory_and_disk_usage"}
+{"text": "Check if there are duplicate images in Pictures", "label": 2, "intent": "duplicate_file_finder"}
+{"text": "Is it just me or is this thing very hot", "label": 0, "intent": "thermal_and_load_triage"}
+{"text": "ping my router", "label": 4, "intent": "wifi_and_lan_diagnostics"}
+{"text": "what's the alma mater of the man that started youtube", "label": 6, "intent": "open_ended_rag_and_chat"}
+{"text": "Check if I have two copies of the same file on my Desktop", "label": 2, "intent": "duplicate_file_finder"}
+{"text": "temperature", "label": 0, "intent": "thermal_and_load_triage"}
+{"text": "How much space can I reclaim by deleting duplicate files?", "label": 2, "intent": "duplicate_file_finder"}
+{"text": "mac burning", "label": 0, "intent": "thermal_and_load_triage"}
+{"text": "What Bluetooth devices and monitors are connected?", "label": 3, "intent": "peripherals_and_displays"}
+{"text": "how old are rick ad morty", "label": 6, "intent": "open_ended_rag_and_chat"}
+{"text": "How much battery is left on my Bluetooth mouse?", "label": 3, "intent": "peripherals_and_displays"}
+{"text": "whats connected via bluetooth", "label": 3, "intent": "peripherals_and_displays"}
+{"text": "Find duplicate mp3 or audio files on my Desktop", "label": 2, "intent": "duplicate_file_finder"}
+{"text": "power assertions", "label": 5, "intent": "background_daemons_and_sleep"}
+{"text": "local ip", "label": 4, "intent": "wifi_and_lan_diagnostics"}
+{"text": "what is a semitic language", "label": 6, "intent": "open_ended_rag_and_chat"}
+{"text": "router ping", "label": 4, "intent": "wifi_and_lan_diagnostics"}
+{"text": "Show me what is hogging storage on my computer", "label": 1, "intent": "directory_and_disk_usage"}
+{"text": "Look through my documents for my lease agreement", "label": 6, "intent": "open_ended_rag_and_chat"}
+{"text": "Are any of my wireless peripherals low on battery?", "label": 3, "intent": "peripherals_and_displays"}
+{"text": "storage left", "label": 1, "intent": "directory_and_disk_usage"}
+{"text": "List all connected USB and Bluetooth gear", "label": 3, "intent": "peripherals_and_displays"}
+{"text": "Show running brew services and launch agents", "label": 5, "intent": "background_daemons_and_sleep"}
+{"text": "find exact copies of files in downloads", "label": 2, "intent": "duplicate_file_finder"}
+{"text": "how long has my mac been running hot", "label": 0, "intent": "thermal_and_load_triage"}
+{"text": "please take me back to the year 1982", "label": 6, "intent": "open_ended_rag_and_chat"}
+{"text": "Clean up suggestions for duplicate files in Downloads", "label": 2, "intent": "duplicate_file_finder"}
+{"text": "This thing feels like hot lava", "label": 0, "intent": "thermal_and_load_triage"}
+{"text": "why is this thing overheating", "label": 0, "intent": "thermal_and_load_triage"}
+{"text": "Is my Wi-Fi signal weak or noisy?", "label": 4, "intent": "wifi_and_lan_diagnostics"}
+{"text": "Find my tax return PDF from last year", "label": 6, "intent": "open_ended_rag_and_chat"}
+{"text": "what are some ways to reduce spending", "label": 6, "intent": "open_ended_rag_and_chat"}
+{"text": "what years has korea been at war", "label": 6, "intent": "open_ended_rag_and_chat"}
+{"text": "are there two versions of the same file on Desktop", "label": 2, "intent": "duplicate_file_finder"}
+{"text": "Check disk usage in ~/Projects", "label": 1, "intent": "directory_and_disk_usage"}
+{"text": "Is my external monitor running at 60Hz or 120Hz?", "label": 3, "intent": "peripherals_and_displays"}
+{"text": "Show details on my built-in and external displays", "label": 3, "intent": "peripherals_and_displays"}
+{"text": "Show me my RAM and CPU load", "label": 0, "intent": "thermal_and_load_triage"}
+{"text": "My computer is on fire", "label": 0, "intent": "thermal_and_load_triage"}
+{"text": "Are any USB devices connected right now?", "label": 3, "intent": "peripherals_and_displays"}
+{"text": "Why is my screen refusing to turn off when I step away?", "label": 5, "intent": "background_daemons_and_sleep"}
+{"text": "Why is my fan so loud right now", "label": 0, "intent": "thermal_and_load_triage"}
+{"text": "what is the largest state in the us", "label": 6, "intent": "open_ended_rag_and_chat"}
+{"text": "Find redundant copies of files I can safely delete", "label": 2, "intent": "duplicate_file_finder"}
+{"text": "Check if my MIDI controller is detected over USB", "label": 3, "intent": "peripherals_and_displays"}
+{"text": "What did my cover letter for summer 2026 say?", "label": 6, "intent": "open_ended_rag_and_chat"}
+{"text": "which files did I download multiple times", "label": 2, "intent": "duplicate_file_finder"}
+{"text": "What displays are currently active?", "label": 3, "intent": "peripherals_and_displays"}
+{"text": "Show me the current CPU and RAM load", "label": 0, "intent": "thermal_and_load_triage"}
+{"text": "Show active IP addresses on my local network", "label": 4, "intent": "wifi_and_lan_diagnostics"}
+{"text": "Are there any cloned files cluttering my Desktop?", "label": 2, "intent": "duplicate_file_finder"}
+{"text": "Scan my local network for connected devices", "label": 4, "intent": "wifi_and_lan_diagnostics"}
+{"text": "why isnt my display sleeping", "label": 5, "intent": "background_daemons_and_sleep"}
+{"text": "Help! my mac is running so slow and hot", "label": 0, "intent": "thermal_and_load_triage"}
+{"text": "How is my CPU/RAM?", "label": 0, "intent": "thermal_and_load_triage"}
+{"text": "launch agents", "label": 5, "intent": "background_daemons_and_sleep"}
+{"text": "My internet feels super laggy, check my connection", "label": 4, "intent": "wifi_and_lan_diagnostics"}
+{"text": "Scan ~/Documents for duplicate PDFs", "label": 2, "intent": "duplicate_file_finder"}
+{"text": "when is the next nintendo direct", "label": 6, "intent": "open_ended_rag_and_chat"}
+{"text": "List all IPs and MAC addresses on my LAN", "label": 4, "intent": "wifi_and_lan_diagnostics"}
+{"text": "how many devices are on my network", "label": 4, "intent": "wifi_and_lan_diagnostics"}
+{"text": "is va treatment free for veterans", "label": 6, "intent": "open_ended_rag_and_chat"}
+{"text": "who is the scariest character in start trek", "label": 6, "intent": "open_ended_rag_and_chat"}
+{"text": "Are there multiple copies of the same file in my Documents?", "label": 2, "intent": "duplicate_file_finder"}
+{"text": "Check if any files in ~/Desktop are exact copies", "label": 2, "intent": "duplicate_file_finder"}
+{"text": "Are any Homebrew services running right now?", "label": 5, "intent": "background_daemons_and_sleep"}
+{"text": "Scan my Downloads folder for duplicate files", "label": 2, "intent": "duplicate_file_finder"}
+{"text": "bluetooth devices", "label": 3, "intent": "peripherals_and_displays"}
+{"text": "list active bluetooth connections", "label": 3, "intent": "peripherals_and_displays"}
+{"text": "Help me figure out why my computer is running so slow", "label": 0, "intent": "thermal_and_load_triage"}
+{"text": "check monitor refresh rate", "label": 3, "intent": "peripherals_and_displays"}
+{"text": "Show me the largest files in ~/Documents", "label": 1, "intent": "directory_and_disk_usage"}
+{"text": "Should I delete Time Machine local snapshots to save space?", "label": 6, "intent": "open_ended_rag_and_chat"}
+{"text": "Provide thermal status update", "label": 0, "intent": "thermal_and_load_triage"}
+{"text": "Is any app blocking idle sleep right now?", "label": 5, "intent": "background_daemons_and_sleep"}
+{"text": "What does my offer letter say about my start date?", "label": 6, "intent": "open_ended_rag_and_chat"}
+{"text": "What is the current temperature of my processor?", "label": 0, "intent": "thermal_and_load_triage"}
+{"text": "display powermetrics", "label": 0, "intent": "thermal_and_load_triage"}
+{"text": "how many players are on the chicago bulls", "label": 6, "intent": "open_ended_rag_and_chat"}
+{"text": "what is the solution to the grandfather paradox", "label": 6, "intent": "open_ended_rag_and_chat"}
+{"text": "What does load average mean on Unix systems?", "label": 6, "intent": "open_ended_rag_and_chat"}
+{"text": "How much processor usage do I have", "label": 0, "intent": "thermal_and_load_triage"}
+{"text": "can you list me tiger wood's stats", "label": 6, "intent": "open_ended_rag_and_chat"}
+{"text": "arp table", "label": 4, "intent": "wifi_and_lan_diagnostics"}
+{"text": "Something is keeping my MacBook awake and draining battery, what is it?", "label": 5, "intent": "background_daemons_and_sleep"}
+{"text": "temperature and load", "label": 0, "intent": "thermal_and_load_triage"}
+{"text": "What devices are on my local network?", "label": 4, "intent": "wifi_and_lan_diagnostics"}
+{"text": "Search my local files for notes on ModernBERT", "label": 6, "intent": "open_ended_rag_and_chat"}
+{"text": "give me the local newsi", "label": 6, "intent": "open_ended_rag_and_chat"}
+{"text": "What is my ram usage?", "label": 0, "intent": "thermal_and_load_triage"}
+{"text": "refresh rate", "label": 3, "intent": "peripherals_and_displays"}
+{"text": "find out for me what kind of benefits military veterans have after retirement", "label": 6, "intent": "open_ended_rag_and_chat"}
+{"text": "scan desktop storage", "label": 1, "intent": "directory_and_disk_usage"}
+{"text": "how has my thermal load evolved recently?", "label": 0, "intent": "thermal_and_load_triage"}
+{"text": "background daemons", "label": 5, "intent": "background_daemons_and_sleep"}
+{"text": "What did the recruiter say in my interview prep notes?", "label": 6, "intent": "open_ended_rag_and_chat"}
+{"text": "Show running background daemons and agents", "label": 5, "intent": "background_daemons_and_sleep"}
+{"text": "cpu usage", "label": 0, "intent": "thermal_and_load_triage"}
+{"text": "Check my display resolution and refresh rate", "label": 3, "intent": "peripherals_and_displays"}
+{"text": "which character is the most famous from titanic", "label": 6, "intent": "open_ended_rag_and_chat"}
+{"text": "therms", "label": 0, "intent": "thermal_and_load_triage"}
+{"text": "diagnose slow internet on my mac", "label": 4, "intent": "wifi_and_lan_diagnostics"}
+{"text": "What external hardware is attached to my MacBook?", "label": 3, "intent": "peripherals_and_displays"}
+{"text": "find duplicate files on my mac", "label": 2, "intent": "duplicate_file_finder"}
+{"text": "when was the last worker's strike in amsterdam", "label": 6, "intent": "open_ended_rag_and_chat"}
+{"text": "How does thermal throttling protect a CPU from overheating?", "label": 6, "intent": "open_ended_rag_and_chat"}
+{"text": "Display processor load information", "label": 0, "intent": "thermal_and_load_triage"}
+{"text": "downloads space", "label": 1, "intent": "directory_and_disk_usage"}
+{"text": "Check if my external SSD or flash drive is showing up on USB", "label": 3, "intent": "peripherals_and_displays"}
+{"text": "why is wifi lagging", "label": 4, "intent": "wifi_and_lan_diagnostics"}
+{"text": "any usb things plugged in?", "label": 3, "intent": "peripherals_and_displays"}
+{"text": "What devices are plugged into my USB-C ports?", "label": 3, "intent": "peripherals_and_displays"}
+{"text": "active daemons", "label": 5, "intent": "background_daemons_and_sleep"}
+{"text": "What background processes or daemons are running?", "label": 5, "intent": "background_daemons_and_sleep"}
+{"text": "check router and internet ping", "label": 4, "intent": "wifi_and_lan_diagnostics"}
+{"text": "has cpu load been high for a long time", "label": 0, "intent": "thermal_and_load_triage"}
+{"text": "biggest files", "label": 1, "intent": "directory_and_disk_usage"}
+{"text": "display resolution", "label": 3, "intent": "peripherals_and_displays"}
+{"text": "How much disk space do I have left?", "label": 1, "intent": "directory_and_disk_usage"}
+{"text": "largest files on my mac", "label": 1, "intent": "directory_and_disk_usage"}
+{"text": "Find the screenshot I took of the error message yesterday", "label": 6, "intent": "open_ended_rag_and_chat"}
+{"text": "How big is my Desktop folder right now?", "label": 1, "intent": "directory_and_disk_usage"}
+{"text": "Check background daemons and sleep state", "label": 5, "intent": "background_daemons_and_sleep"}
+{"text": "List the top space hogs in my home folder", "label": 1, "intent": "directory_and_disk_usage"}
+{"text": "Who else is on my Wi-Fi network right now?", "label": 4, "intent": "wifi_and_lan_diagnostics"}
+{"text": "can you show me what to close to cool my mac", "label": 0, "intent": "thermal_and_load_triage"}
+{"text": "brew services", "label": 5, "intent": "background_daemons_and_sleep"}
+{"text": "why wont my mac sleep", "label": 5, "intent": "background_daemons_and_sleep"}
+{"text": "how long do wire transfers take", "label": 6, "intent": "open_ended_rag_and_chat"}
+{"text": "What is taking up space in my Pictures folder?", "label": 1, "intent": "directory_and_disk_usage"}
+{"text": "What apps are using the most cpu and ram?", "label": 0, "intent": "thermal_and_load_triage"}
+{"text": "How do I create a custom LaunchAgent plist file on macOS?", "label": 6, "intent": "open_ended_rag_and_chat"}
+{"text": "what could i close to cool down my cpu", "label": 0, "intent": "thermal_and_load_triage"}
+{"text": "Update me on CPU performance", "label": 0, "intent": "thermal_and_load_triage"}
+{"text": "Are my AirPods still connected to my MacBook?", "label": 3, "intent": "peripherals_and_displays"}
+{"text": "Processor", "label": 0, "intent": "thermal_and_load_triage"}
+{"text": "what is the next football game", "label": 6, "intent": "open_ended_rag_and_chat"}
+{"text": "preventing sleep", "label": 5, "intent": "background_daemons_and_sleep"}
+{"text": "Where did all my hard drive space go?", "label": 1, "intent": "directory_and_disk_usage"}
+{"text": "external screen", "label": 3, "intent": "peripherals_and_displays"}
+{"text": "Is the temperature of my mac normal", "label": 0, "intent": "thermal_and_load_triage"}
+{"text": "connected gear", "label": 3, "intent": "peripherals_and_displays"}
+{"text": "Is my Bluetooth trackpad connected?", "label": 3, "intent": "peripherals_and_displays"}
+{"text": "scan for identical files", "label": 2, "intent": "duplicate_file_finder"}
+{"text": "Which files are duplicated across Downloads and Documents?", "label": 2, "intent": "duplicate_file_finder"}
+{"text": "Which third-party launch agents are running in the background?", "label": 5, "intent": "background_daemons_and_sleep"}
+{"text": "What third-party background helpers are running right now?", "label": 5, "intent": "background_daemons_and_sleep"}
+{"text": "Which non-Apple daemons are loaded on my system?", "label": 5, "intent": "background_daemons_and_sleep"}
+{"text": "Show me my thermal readings", "label": 0, "intent": "thermal_and_load_triage"}
+{"text": "Help, how do I cool down my mac?", "label": 0, "intent": "thermal_and_load_triage"}
+{"text": "What was my federal tax withheld on my 2025 W2?", "label": 6, "intent": "open_ended_rag_and_chat"}
+{"text": "list background launch agents", "label": 5, "intent": "background_daemons_and_sleep"}
+{"text": "Give me a disk usage report for Downloads", "label": 1, "intent": "directory_and_disk_usage"}
+{"text": "check for duplicates", "label": 2, "intent": "duplicate_file_finder"}
+{"text": "is it worth investing in target", "label": 6, "intent": "open_ended_rag_and_chat"}
+{"text": "Check my Wi-Fi signal strength and ping", "label": 4, "intent": "wifi_and_lan_diagnostics"}
+{"text": "peripherals", "label": 3, "intent": "peripherals_and_displays"}
+{"text": "where was salt created", "label": 6, "intent": "open_ended_rag_and_chat"}
+{"text": "Find any document mentioning health insurance", "label": 6, "intent": "open_ended_rag_and_chat"}
+{"text": "what animals have alpha males", "label": 6, "intent": "open_ended_rag_and_chat"}
+{"text": "What background apps or updaters are active?", "label": 5, "intent": "background_daemons_and_sleep"}
+{"text": "Check my CPU usage and thermals", "label": 0, "intent": "thermal_and_load_triage"}
+{"text": "launchctl list", "label": 5, "intent": "background_daemons_and_sleep"}
+{"text": "Why is my computer running so slow", "label": 0, "intent": "thermal_and_load_triage"}
+{"text": "Check if my home router is responding slowly", "label": 4, "intent": "wifi_and_lan_diagnostics"}
+{"text": "check sleep assertions", "label": 5, "intent": "background_daemons_and_sleep"}
+{"text": "get me the rates of hacking susceptibility for household in my area", "label": 6, "intent": "open_ended_rag_and_chat"}
+{"text": "how much room is left on my hard drive", "label": 1, "intent": "directory_and_disk_usage"}
+{"text": "Show me which apps i should close to reduce CPU and RAM usage", "label": 0, "intent": "thermal_and_load_triage"}
+{"text": "are deer indigenous to north america", "label": 6, "intent": "open_ended_rag_and_chat"}
+{"text": "What is the IP address of my Sonos or printer on the network?", "label": 4, "intent": "wifi_and_lan_diagnostics"}
+{"text": "Why does my Zoom call keep lagging and dropping packets?", "label": 4, "intent": "wifi_and_lan_diagnostics"}
+{"text": "who is on my wifi", "label": 4, "intent": "wifi_and_lan_diagnostics"}
+{"text": "show biggest folders", "label": 1, "intent": "directory_and_disk_usage"}
+{"text": "Is my mac cpu running like normal?", "label": 0, "intent": "thermal_and_load_triage"}
+{"text": "heaviest loads", "label": 0, "intent": "thermal_and_load_triage"}
+{"text": "wifi speed", "label": 4, "intent": "wifi_and_lan_diagnostics"}
+{"text": "what are my local news stations", "label": 6, "intent": "open_ended_rag_and_chat"}
+{"text": "Is my wireless headset connected?", "label": 3, "intent": "peripherals_and_displays"}
+{"text": "free space", "label": 1, "intent": "directory_and_disk_usage"}
+{"text": "check duplicates in ~/Downloads", "label": 2, "intent": "duplicate_file_finder"}
+{"text": "Find duplicate downloads I can trash", "label": 2, "intent": "duplicate_file_finder"}

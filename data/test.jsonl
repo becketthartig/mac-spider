@@ -1,0 +1,46 @@
+{"text": "duplicate finder", "label": 2, "intent": "duplicate_file_finder"}
+{"text": "Write a bash one-liner to rename all png files in a folder", "label": 6, "intent": "open_ended_rag_and_chat"}
+{"text": "Why is my computer so hot and slow", "label": 0, "intent": "thermal_and_load_triage"}
+{"text": "Check if Chrome or Spotify is blocking system sleep", "label": 5, "intent": "background_daemons_and_sleep"}
+{"text": "how win money in internet", "label": 6, "intent": "open_ended_rag_and_chat"}
+{"text": "Find files with matching content in Downloads", "label": 2, "intent": "duplicate_file_finder"}
+{"text": "what is the origin of the name michael", "label": 6, "intent": "open_ended_rag_and_chat"}
+{"text": "do i have duplicate files wasting space", "label": 2, "intent": "duplicate_file_finder"}
+{"text": "Check the battery level on my AirPods", "label": 3, "intent": "peripherals_and_displays"}
+{"text": "List every Bluetooth device linked to this Mac", "label": 3, "intent": "peripherals_and_displays"}
+{"text": "Which Bluetooth accessories are paired and connected right now?", "label": 3, "intent": "peripherals_and_displays"}
+{"text": "Why is my audio still playing through Bluetooth, what is connected?", "label": 3, "intent": "peripherals_and_displays"}
+{"text": "Find my homework 1 PDF in Downloads", "label": 6, "intent": "open_ended_rag_and_chat"}
+{"text": "Explain what ARP spoofing is on a local network", "label": 6, "intent": "open_ended_rag_and_chat"}
+{"text": "Detect duplicate files by hash in Downloads", "label": 2, "intent": "duplicate_file_finder"}
+{"text": "how much gb do i have left", "label": 1, "intent": "directory_and_disk_usage"}
+{"text": "Its really hot outside, is that making my mac run slower", "label": 0, "intent": "thermal_and_load_triage"}
+{"text": "Am I connected to Wi-Fi and what is my router IP?", "label": 4, "intent": "wifi_and_lan_diagnostics"}
+{"text": "How is my memory doing", "label": 0, "intent": "thermal_and_load_triage"}
+{"text": "RAM", "label": 0, "intent": "thermal_and_load_triage"}
+{"text": "I think I downloaded the same installer twice, can you check?", "label": 2, "intent": "duplicate_file_finder"}
+{"text": "test wifi connection", "label": 4, "intent": "wifi_and_lan_diagnostics"}
+{"text": "can you check my privacy online settting", "label": 6, "intent": "open_ended_rag_and_chat"}
+{"text": "sleep blockers", "label": 5, "intent": "background_daemons_and_sleep"}
+{"text": "heavy files on desktop", "label": 1, "intent": "directory_and_disk_usage"}
+{"text": "who are dan and dave", "label": 6, "intent": "open_ended_rag_and_chat"}
+{"text": "Show all active sleep assertions from pmset", "label": 5, "intent": "background_daemons_and_sleep"}
+{"text": "my mac is hotttt", "label": 0, "intent": "thermal_and_load_triage"}
+{"text": "bluetooth battery", "label": 3, "intent": "peripherals_and_displays"}
+{"text": "are tattoos safe to get", "label": 6, "intent": "open_ended_rag_and_chat"}
+{"text": "dns latency", "label": 4, "intent": "wifi_and_lan_diagnostics"}
+{"text": "hot and slowly this thing is running", "label": 0, "intent": "thermal_and_load_triage"}
+{"text": "show third party daemons", "label": 5, "intent": "background_daemons_and_sleep"}
+{"text": "Audit my running launchctl background agents", "label": 5, "intent": "background_daemons_and_sleep"}
+{"text": "Rank the largest subdirectories in Documents", "label": 1, "intent": "directory_and_disk_usage"}
+{"text": "Why does Bluetooth audio drop to low quality when using the mic?", "label": 6, "intent": "open_ended_rag_and_chat"}
+{"text": "What projects did I list on the resume on my Desktop?", "label": 6, "intent": "open_ended_rag_and_chat"}
+{"text": "How much storage is my Movies folder using?", "label": 1, "intent": "directory_and_disk_usage"}
+{"text": "How is the usage of my processor and ram", "label": 0, "intent": "thermal_and_load_triage"}
+{"text": "whats my local ip address", "label": 4, "intent": "wifi_and_lan_diagnostics"}
+{"text": "do people prefer summer over fall", "label": 6, "intent": "open_ended_rag_and_chat"}
+{"text": "Check space used by my Applications folder", "label": 1, "intent": "directory_and_disk_usage"}
+{"text": "wifi diagnostics", "label": 4, "intent": "wifi_and_lan_diagnostics"}
+{"text": "Why does my CPU feel so hot?", "label": 0, "intent": "thermal_and_load_triage"}
+{"text": "Is it just hot outside or is my mac running hot?", "label": 0, "intent": "thermal_and_load_triage"}
+{"text": "Tell me my RAM and cpu load", "label": 0, "intent": "thermal_and_load_triage"}

@@ -1,0 +1,46 @@
+{"text": "heaviest apps", "label": 0, "intent": "thermal_and_load_triage"}
+{"text": "Look for identical files wasting space in Downloads", "label": 2, "intent": "duplicate_file_finder"}
+{"text": "Are there duplicate files on my Desktop?", "label": 2, "intent": "duplicate_file_finder"}
+{"text": "airpods battery", "label": 3, "intent": "peripherals_and_displays"}
+{"text": "what's the runtime of all the lord of the rings movies combined", "label": 6, "intent": "open_ended_rag_and_chat"}
+{"text": "List all duplicate file groups in Downloads", "label": 2, "intent": "duplicate_file_finder"}
+{"text": "Test my internet latency and DNS response time", "label": 4, "intent": "wifi_and_lan_diagnostics"}
+{"text": "whats keeping my mac awake", "label": 5, "intent": "background_daemons_and_sleep"}
+{"text": "CPU", "label": 0, "intent": "thermal_and_load_triage"}
+{"text": "find huge files in ~/Downloads", "label": 1, "intent": "directory_and_disk_usage"}
+{"text": "Check Wi-Fi link status and transmit rate", "label": 4, "intent": "wifi_and_lan_diagnostics"}
+{"text": "Check latency to Cloudflare DNS and my gateway", "label": 4, "intent": "wifi_and_lan_diagnostics"}
+{"text": "what screen resolution am I running", "label": 3, "intent": "peripherals_and_displays"}
+{"text": "Break down storage usage inside my Desktop", "label": 1, "intent": "directory_and_disk_usage"}
+{"text": "What background tasks are keeping my Mac awake?", "label": 5, "intent": "background_daemons_and_sleep"}
+{"text": "check wireless headphones battery", "label": 3, "intent": "peripherals_and_displays"}
+{"text": "find dupes", "label": 2, "intent": "duplicate_file_finder"}
+{"text": "Why do lithium-ion batteries degrade over time?", "label": 6, "intent": "open_ended_rag_and_chat"}
+{"text": "computer hot help", "label": 0, "intent": "thermal_and_load_triage"}
+{"text": "Which folders are eating up all my storage?", "label": 1, "intent": "directory_and_disk_usage"}
+{"text": "Why won't my MacBook go to sleep?", "label": 5, "intent": "background_daemons_and_sleep"}
+{"text": "Check active sleep blockers and power assertions", "label": 5, "intent": "background_daemons_and_sleep"}
+{"text": "How does SHA-256 hashing detect duplicate files?", "label": 6, "intent": "open_ended_rag_and_chat"}
+{"text": "when did the mls start", "label": 6, "intent": "open_ended_rag_and_chat"}
+{"text": "What is the difference between 2.4 GHz and 5 GHz Wi-Fi bands?", "label": 6, "intent": "open_ended_rag_and_chat"}
+{"text": "memory usage", "label": 0, "intent": "thermal_and_load_triage"}
+{"text": "Is there a lot of swap with on SSD", "label": 0, "intent": "thermal_and_load_triage"}
+{"text": "Why are web pages taking forever to load?", "label": 4, "intent": "wifi_and_lan_diagnostics"}
+{"text": "any headlines from my areai", "label": 6, "intent": "open_ended_rag_and_chat"}
+{"text": "Why is my Mac not auto-sleeping?", "label": 5, "intent": "background_daemons_and_sleep"}
+{"text": "What is my CPU temperature?", "label": 0, "intent": "thermal_and_load_triage"}
+{"text": "What is a launchd daemon in macOS?", "label": 6, "intent": "open_ended_rag_and_chat"}
+{"text": "extra copies of files", "label": 2, "intent": "duplicate_file_finder"}
+{"text": "Which directory in my home folder is the largest?", "label": 1, "intent": "directory_and_disk_usage"}
+{"text": "what year was star trek released", "label": 6, "intent": "open_ended_rag_and_chat"}
+{"text": "Tell me if my mac is running hot", "label": 0, "intent": "thermal_and_load_triage"}
+{"text": "What does caffeinate do in the macOS terminal?", "label": 6, "intent": "open_ended_rag_and_chat"}
+{"text": "is anything connected to bluetooth right now", "label": 3, "intent": "peripherals_and_displays"}
+{"text": "Can you tell me my cpu load?", "label": 0, "intent": "thermal_and_load_triage"}
+{"text": "Give me metrics about my RAM", "label": 0, "intent": "thermal_and_load_triage"}
+{"text": "Check Bluetooth peripheral status", "label": 3, "intent": "peripherals_and_displays"}
+{"text": "Can you explain why my computer is running slow", "label": 0, "intent": "thermal_and_load_triage"}
+{"text": "whats eating my storage", "label": 1, "intent": "directory_and_disk_usage"}
+{"text": "Why is my Wi-Fi slow right now?", "label": 4, "intent": "wifi_and_lan_diagnostics"}
+{"text": "is the stock market up or down today", "label": 6, "intent": "open_ended_rag_and_chat"}
+{"text": "how many points has the nyse gone up by this month", "label": 6, "intent": "open_ended_rag_and_chat"}
