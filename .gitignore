@@ -1,2 +1,4 @@
 .venv
 test_handlers.py
+__pycache__/
+*.py[cod]
